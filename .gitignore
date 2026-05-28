@@ -1,0 +1,12 @@
+# Compiled binaries
+*.exe
+*.o
+*.out
+
+# Specific executables
+hello
+main
+
+# OS files
+.DS_Store
+Thumbs.db
